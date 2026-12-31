@@ -1,59 +1,63 @@
-# FORMA | Smart Registration Platform
+# FORMA | Online Registration Platform
 
-\<p align="center">   \<strong>A Structured. Interactive. Seamless Registration Experience.\</strong> \</p>
+### A smarter way to manage the registration experience.
 
-\<p align="center">   A modern front-end registration application designed to simplify information collection through an intuitive, multi-step user experience. \</p>
+FORMA is a modern and interactive registration web application built with React. It provides a structured four-step workflow that makes collecting, managing, and reviewing candidate information simple and intuitive.
 
 ---
 
 ## Overview
 
-**FORMA** is a modern registration platform developed to provide a clear, organized, and user-friendly registration process.
+FORMA is designed to streamline the online registration process through a clean interface and an organized user journey.
 
-The application guides users through four structured stages, allowing them to enter personal details, configure account credentials, provide educational information, and review their application before confirmation.
+Instead of presenting users with a long and overwhelming form, the application divides registration into four logical stages, allowing candidates to complete their information progressively and review their details before submission.
 
-Built with React, FORMA focuses on component-based architecture, interactive form elements, input validation, and a clean interface.
+The project demonstrates practical front-end development concepts, including reusable React components, state management, dynamic form fields, event handling, and form validation.
 
-## Core Features
+## Key Features
 
-- **Multi-Step Registration:** A four-stage registration workflow with structured navigation.
-- **Personal Profile Management:** Collects personal details, contact information, and profile photos.
+- **Four-Step Registration Workflow:** A structured process covering personal information, account details, education, and final confirmation.
+- **Personal Information Management:** Collects candidate details, contact information, address, and optional profile photo.
 - **Account Configuration:** Includes username creation, password confirmation, and password visibility controls.
-- **Educational Information:** Captures academic background, training preferences, and programming skills.
-- **Dynamic Data Management:** Allows users to add and remove educational qualifications.
-- **Form Validation:** Validates required fields and checks input formats.
-- **File Uploads:** Supports profile images and PDF CV documents with file type and size restrictions.
-- **Application Preview:** Provides a summary of entered information before confirmation.
-- **Registration Confirmation:** Displays a success message after completing the registration process.
-- **Responsive Layout:** Adapts the interface to different screen sizes.
+- **Education & Training Profile:** Collects academic background, training preferences, technical skills, and programming experience.
+- **Dynamic Diploma Management:** Allows candidates to add and remove educational qualifications.
+- **Interactive Form Validation:** Checks required information and validates entries before moving to the next stage.
+- **File Upload Management:** Supports profile images in JPG/PNG format and CV documents in PDF format, with file size restrictions.
+- **Application Preview:** Allows candidates to review their entered information throughout the registration process.
+- **Progress Navigation:** Provides clear navigation between registration stages.
+- **Registration Confirmation:** Displays a confirmation message after successful submission.
+- **Form Reset:** Allows users to restart the registration process.
 
-## Registration Process
+## Registration Workflow
 
-| Stage | Module                | Description                                        |
-| :---: | --------------------- | -------------------------------------------------- |
-|   01  | Personal Information  | Personal details and contact information           |
-|   02  | Account & Security    | Account identification and password setup          |
-|   03  | Education & Training  | Academic profile, skills, and training preferences |
-|   04  | Review & Confirmation | Application review and final confirmation          |
+| Step | Section | Description |
+|:---:|---|---|
+| 01 | Personal Information | Personal details, contact information, and profile photo. |
+| 02 | Account & Security | Username and password configuration. |
+| 03 | Education & Training | Academic background, technical skills, and training preferences. |
+| 04 | Review & Confirmation | Application summary and registration confirmation. |
 
 ## Technology Stack
 
-| Technology        | Role                                 |
-| ----------------- | ------------------------------------ |
-| React             | User interface development           |
-| JavaScript (ES6+) | Application logic and interactivity  |
-| HTML5             | Semantic application structure       |
-| CSS3              | Layout and visual styling            |
-| Vite              | Development server and build tooling |
+| Technology | Purpose |
+|---|---|
+| React 19 | Building reusable and interactive UI components. |
+| JavaScript ES6+ | Application logic and dynamic interactions. |
+| HTML5 | Structuring the application. |
+| CSS3 | Styling and interface layout. |
+| Vite | Development server and build tooling. |
+| ESLint | Code quality and consistency checks. |
 
-## Project Structure
+## Project Architecture
 
 ```text
-FORMA/
+Forma-Registration/
 │
 ├── public/
 │
 ├── src/
+│   ├── assets/
+│   │
 │   ├── components/
 │   │   ├── Champs.jsx
 │   │   ├── Recap.jsx
@@ -74,15 +78,19 @@ FORMA/
 │
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── eslint.config.js
+├── vite.config.js
 └── README.md
 ```
 
 ## Getting Started
 
-Follow the instructions below to run FORMA locally.
+Follow these instructions to install and run the project locally.
 
 ### Prerequisites
+
+Make sure you have the following installed:
 
 - Node.js
 - npm
@@ -101,13 +109,13 @@ git clone https://github.com/sara-karmach/Forma-Registration.git
 cd Forma-Registration
 ```
 
-**3. Install project dependencies**
+**3. Install dependencies**
 
 ```bash
 npm install
 ```
 
-**4. Launch the development server**
+**4. Start the development server**
 
 ```bash
 npm run dev
@@ -115,43 +123,53 @@ npm run dev
 
 **5. Open the application**
 
-Visit the local development URL displayed in your terminal.
+Open the local development URL displayed in your terminal.
 
 ## Available Scripts
 
-| Command           | Description                   |
-| ----------------- | ----------------------------- |
-| `npm run dev`     | Starts the development server |
-| `npm run build`   | Creates a production build    |
-| `npm run preview` | Previews the production build |
-| `npm run lint`    | Runs ESLint checks            |
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server. |
+| `npm run build` | Generates the production build. |
+| `npm run preview` | Previews the production build. |
+| `npm run lint` | Checks the code using ESLint. |
 
-## Implementation Highlights
+## Technical Highlights
 
-FORMA demonstrates the practical use of React concepts, including:
+FORMA showcases several fundamental React development concepts:
 
 - Functional components and component reusability.
-- React Hooks and state management with `useState`.
-- Props for communication between components.
-- Conditional rendering based on the current registration stage.
-- Dynamic rendering of form fields and educational records.
-- Event handling and controlled form inputs.
-- Separation of validation logic from the user interface.
+- React Hooks and state management using `useState`.
+- Props and component communication.
+- Controlled form inputs.
+- Conditional rendering.
+- Dynamic lists and form field management.
+- Event handling and user interactions.
+- Separation of validation logic into a dedicated module.
+- Reusable input, selection, radio, checkbox, and upload components.
 
 ## Project Scope
 
-FORMA is currently a front-end application. Registration information is managed through React state during the active application session. Backend integration, database storage, and persistent user authentication are outside the current project scope.
+FORMA is currently implemented as a front-end application. Form information is managed using React state during the active session.
+
+No backend service, database integration, or persistent account authentication is currently implemented.
+
+## Future Improvements
+
+Potential enhancements for future versions include:
+
+- Backend and database integration.
+- Secure user authentication.
+- Persistent registration records.
+- Administrative dashboard for managing applications.
+- Automated registration confirmation emails.
 
 ## Author
 
 **Sara Karmach**
 
-Front-End Developer | React & JavaScript
+Front-End Development | React & JavaScript
 
 ---
 
-\<p align="center">
-&#x20; \<strong>FORMA\</strong>
-&#x20; \<br/>
-&#x20; \<em>Making every registration experience simpler and more organized.\</em>
-\</p>
+*FORMA — Making online registration simpler, clearer, and more intuitive.*
