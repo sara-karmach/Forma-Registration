@@ -84,6 +84,17 @@ Forma-Registration/
 └── README.md
 ```
 
+## Screenshots
+
+![Step 1](screenshots/etape1.png)
+
+![Step 2](screenshots/etape2.png)
+
+![Step 3](screenshots/etape3.png)
+
+![Step 4](screenshots/etape4.png)
+
+
 ## Getting Started
 
 Follow these instructions to install and run the project locally.
@@ -174,12 +185,3 @@ Front-End Development | React & JavaScript
 
 *FORMA — Making online registration simpler, clearer, and more intuitive.*
 
-## Screenshots
-
-![Step 1](screenshots/etape1.png)
-
-![Step 2](screenshots/etape2.png)
-
-![Step 3](screenshots/etape3.png)
-
-![Step 4](screenshots/etape4.png)
